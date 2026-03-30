@@ -154,3 +154,10 @@ Check out [issues labeled "good first issue"](https://github.com/imDarshanGK/AI-
 
 ## Contributing
 See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-30
